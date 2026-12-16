@@ -1,6 +1,6 @@
 MIT License
 
-Copyright (c) 2024 frymanofer
+Copyright (c) 2024 SyteMLLabs Sàrl (DaVoice)
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -19,3 +19,10 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+---
+
+The MIT license above covers the example and wrapper source code only. It does
+not cover the compiled KeyWordDetection framework or the wake word models in
+this repository. They are proprietary to SyteMLLabs Sàrl (DaVoice); see
+MODEL_NOTICES.md.
